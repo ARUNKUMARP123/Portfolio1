@@ -1,0 +1,15 @@
+<svg width="169" height="174" viewBox="0 0 169 174" role="img" xmlns="http://www.w3.org/2000/svg"><defs><mask id="imagine-text-gaps-xq284h" maskUnits="userSpaceOnUse"><rect x="0" y="0" width="169" height="174" fill="white"/><rect x="2.4949450492858887" y="5.9397478103637695" width="164.02378845214844" height="160.06466674804688" fill="black" rx="2"/></mask></defs>
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Rotating circular text: Creative Web Developer From India</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">White text fills the complete circle seamlessly with continuous rotation animation at 169x172 size</desc>
+
+  
+
+  <g style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <path id="circle-path" d="&#10;      M 84.5,16&#10;      a 70,70 0 1,1 -0.001,0&#10;      Z&#10;    " fill="none" mask="url(#imagine-text-gaps-xq284h)" style="fill:none;stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text font-family="Arial, sans-serif" font-size="8.5" font-weight="600" fill="#ffffff" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:8.5px;font-weight:600;text-anchor:start;dominant-baseline:auto">
+      <textPath href="#circle-path" startOffset="0%" textLength="440" lengthAdjust="spacing" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:8.5px;font-weight:600;text-anchor:start;dominant-baseline:auto">
+        Creative Web Developer From India • Creative Web Developer From India •
+      </textPath>
+    </text>
+  </g>
+</svg>
